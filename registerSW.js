@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/lunch-wheel/sw.js', { scope: '/lunch-wheel/' })})}

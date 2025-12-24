@@ -1,0 +1,1 @@
+{"name":"今天中午吃什么？","short_name":"午餐转盘","description":"一个帮助你决定午餐吃什么的大转盘应用","start_url":"/lunch-wheel/","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff","lang":"en","scope":"/lunch-wheel/","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
